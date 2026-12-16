@@ -1,31 +1,130 @@
+<h1 align="center">Luís Angelis</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Ol%C3%A1%2C+eu+sou+o+Lu%C3%ADs!+)](https://git.io/typing-svg)
+<h3 align="center">
+  Software Developer | Delphi | PostgreSQL | ERP Systems
+</h3>
 
-- 👨‍💻 Desenvolvedor de Software.
-- 🌱 Estudante de Ciencias da Computação   
-- 🐱‍ Técnico em Desenvolvimento de Sistemas 
-- ⚡ Aficcionado por hardware, software. 
+<p align="center">
+  Desenvolvimento de software • Integrações • Automação
+</p>
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/luisangelis014)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisangelis/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/luisangelis/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/lhrangelis">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-## Tecnologias mais utilizadas:
+---
 
-<div style="display: inline_block">
-  <img align="center" alt="delphi" src="https://img.shields.io/badge/Delphi_RAD_Studio-B22222?style=for-the-badge&logo=delphi&logoColor=white"/>
-  <img align="center" alt="postgresql" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>      
-<br>
- 
- ## Ferramentas mais utilizadas:
-  <div style="display: inline_block">
-  <img align="center" alt="delphi" src="https://img.shields.io/badge/Delphi_RAD_Studio-B22222?style=for-the-badge&logo=delphi&logoColor=white"/>  
-  <img align="center" alt="visual" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/>
-  <img align="center" alt="visual" src="https://img.shields.io/badge/Microsoft-666666?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  <img align="center" alt="visual" src="https://img.shields.io/badge/apache%20netbeans-1B6AC6?style=for-the-badge&logo=apache%20netbeans%20IDE&logoColor=white!"/>
-  <img align="center" alt="visual" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>  
- <br>
-    
-<br>
+## Sobre mim
 
-Sempre em busca do conhecimento, aprendendo a cada dia, foco e perseverança.
-<br>
+Sou Desenvolvedor de Software com experiência em
+desenvolvimento e sustentação de sistemas ERP,
+integrações de APIs e automação de processos.
+
+Atualmente, atuo na Domtec Sistemas, trabalhando
+principalmente com Delphi e PostgreSQL, manutenção
+de sistemas, análise de problemas e implementação
+de soluções para demandas de negócio.
+
+Tenho interesse especial em arquitetura de software,
+qualidade de código e desenvolvimento de aplicações
+eficientes, organizadas e de fácil manutenção.
+
+- Técnico em Desenvolvimento de Sistemas
+- Estudante de Ciência da Computação
+- Desenvolvedor de sistemas ERP
+- Entusiasta de arquitetura e boas práticas de software
+
+---
+
+## Stack tecnológica
+
+### Desenvolvimento
+
+![Delphi](https://img.shields.io/badge/Delphi-E62431?style=flat-square&logo=delphi&logoColor=white)
+![Object Pascal](https://img.shields.io/badge/Object%20Pascal-333333?style=flat-square)
+![VCL](https://img.shields.io/badge/VCL-E62431?style=flat-square)
+![FireDAC](https://img.shields.io/badge/FireDAC-E62431?style=flat-square)
+
+### Banco de dados
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+
+### Integrações
+
+![REST](https://img.shields.io/badge/REST%20API-009688?style=flat-square)
+![SOAP](https://img.shields.io/badge/SOAP-7952B3?style=flat-square)
+![JSON](https://img.shields.io/badge/JSON-333333?style=flat-square&logo=json)
+![XML](https://img.shields.io/badge/XML-E34F26?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+### Ferramentas e componentes
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![FastReport](https://img.shields.io/badge/FastReport-00599C?style=flat-square)
+![ACBr](https://img.shields.io/badge/ACBr-00875A?style=flat-square)
+![TecnoSpeed](https://img.shields.io/badge/TecnoSpeed-005CA9?style=flat-square)
+
+---
+
+## Competências e boas práticas
+
+- Programação Orientada a Objetos (POO)
+- Princípios SOLID
+- Clean Code
+- Design Patterns
+- Refatoração de código
+- Debugging e resolução de problemas
+- Code Review
+- Integração de sistemas
+- Automação de processos
+- Metodologias ágeis - Kanban
+
+---
+
+## Experiência profissional
+
+Minha atuação envolve:
+
+- Desenvolvimento e sustentação de sistemas ERP.
+- Investigação e correção de problemas em aplicações.
+- Desenvolvimento de consultas e rotinas SQL.
+- Integração com APIs REST e SOAP.
+- Manipulação de dados JSON e XML.
+- Desenvolvimento e manutenção de relatórios.
+- Automação de processos operacionais.
+- Melhoria contínua da qualidade de código.
+
+---
+
+## Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Vendly](https://github.com/lhrangelis/vendly) | Sistema web de gestão comercial | TypeScript, Node.js, Prisma |
+| [Trimox Front-end](https://github.com/lhrangelis/trimox-front-end) | Interface de gestão para barbearias e salões | Next.js, React, TypeScript |
+| [Trimox Back-end](https://github.com/lhrangelis/trimox-back-end) | Planejamento da arquitetura de back-end | PostgreSQL, Supabase |
+
+---
+
+## Estudos e desenvolvimento contínuo
+
+- Clean Code
+- SOLID Principles of Object Oriented Design
+- Object Oriented Programming and Design
+- Arquitetura de software
+- Design Patterns
+- Testes unitários
+- CI/CD
+
+---
+
+## Contato profissional
+
+[![LinkedIn](https://img.shields.io/badge/Conecte--se%20comigo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisangelis/)
