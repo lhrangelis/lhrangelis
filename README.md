@@ -103,13 +103,21 @@ Minha atuação envolve:
 
 ---
 
-## Projetos em destaque
+## Projetos pessoais
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Vendly](https://github.com/lhrangelis/vendly) | Sistema web de gestão comercial | TypeScript, Node.js, Prisma |
-| [Trimox Front-end](https://github.com/lhrangelis/trimox-front-end) | Interface de gestão para barbearias e salões | Next.js, React, TypeScript |
-| [Trimox Back-end](https://github.com/lhrangelis/trimox-back-end) | Planejamento da arquitetura de back-end | PostgreSQL, Supabase |
+| [MeuBolso](https://github.com/lhrangelis/meubolso-app) | Aplicativo multiplataforma de gestão financeira pessoal, com controle de receitas, despesas, transferências, orçamentos, metas e dashboards financeiros. | React Native, Expo, TypeScript, Supabase, PostgreSQL |
+
+---
+
+## Projetos profissionais - Iniciativas próprias
+
+| Projeto | Descrição | Competências |
+|---|---|---|
+| [Automação de Integração - Extrato K8](https://lnkd.in/p/dvQsSgGX) | Ferramenta interna desenvolvida por iniciativa própria na Domtec Sistemas para automatizar a obtenção de credenciais de integração, reduzir processos manuais e proporcionar maior autonomia à equipe de Implantação. | REST API, JSON, autenticação, descriptografia e automação de processos |
+
+> Os projetos profissionais são apresentados exclusivamente para fins de portfólio, respeitando a confidencialidade das informações e do código-fonte corporativo.
 
 ---
 
